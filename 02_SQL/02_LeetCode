@@ -71,6 +71,15 @@ ON p1.email = p2.email
 AND p1.id > p2.id;
 
 
+#----------------------------------------
+1683. Invalid Tweets
+#---------------------------------------
+SELECT tweet_id 
+FROM Tweets 
+WHERE CHAR_LENGTH(content) > 15;
+
+
+
 
 
 
