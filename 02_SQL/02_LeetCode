@@ -78,6 +78,17 @@ SELECT tweet_id
 FROM Tweets 
 WHERE CHAR_LENGTH(content) > 15;
 
+#----------------------------------------
+182. Duplicate emails 
+#----------------------------------------
+SELECT email
+FROM Person
+GROUP BY email
+HAVING COUNT(email) > 1;
+
+
+
+
 
 
 
