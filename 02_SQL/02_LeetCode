@@ -1,4 +1,4 @@
-8#LEETCODE QUESTIONS AND ITS SOLUTIONS 
+#LEETCODE QUESTIONS AND ITS SOLUTIONS 
 
 #---------------------------------------
 # 1757. Recyclable and Low Fat Products
@@ -182,6 +182,18 @@ BEGIN
       LIMIT 1 OFFSET N
   );
 END
+
+#--------------------------------------------------
+178. Rank scores.
+#--------------------------------------------------
+SELECT 
+    score,
+    DENSE_RANK() OVER (ORDER BY score DESC) AS 'rank'
+FROM 
+    Scores
+ORDER BY 
+    score DESC;
+
 
 
 
