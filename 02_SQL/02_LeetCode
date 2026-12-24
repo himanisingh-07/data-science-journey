@@ -226,7 +226,16 @@ WHERE (e.departmentId, e.salary) IN (
     GROUP BY departmentId
 );
 
-
+#--------------------------------------------------
+511: Game Play Analysis I, 
+#--------------------------------------------------
+SELECT 
+    player_id, 
+    MIN(event_date) AS first_login
+FROM 
+    Activity
+GROUP BY 
+    player_id;
 
 
 
