@@ -263,6 +263,19 @@ WHERE sales_id NOT IN (
     JOIN Company c ON o.com_id = c.com_id
     WHERE c.name = 'RED'
 );
+#--------------------------------------------------
+610: Triangle Judgement
+#--------------------------------------------------
+
+SELECT 
+    x, 
+    y, 
+    z,
+    CASE 
+        WHEN x + y > z AND x + z > y AND y + z > x THEN 'Yes'
+        ELSE 'No'
+    END AS triangle
+FROM Triangle;
 
 
 
