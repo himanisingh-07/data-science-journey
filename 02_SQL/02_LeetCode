@@ -296,7 +296,7 @@ SET sex = CASE
 END;
 
 #--------------------------------------------------
-1068. Product Sales Analysis I
+1084 Sales Analysis III
 #--------------------------------------------------
 SELECT 
     p.product_name, 
@@ -308,4 +308,20 @@ INNER JOIN
     Product p 
 ON 
     s.product_id = p.product_id;
+
+#--------------------------------------------------
+1068. Pr
+#--------------------------------------------------
+SELECT 
+    p.product_id, 
+    p.product_name
+FROM Product p
+JOIN Sales s 
+    ON p.product_id = s.product_id
+GROUP BY 
+    p.product_id, 
+    p.product_name
+HAVING 
+    MIN(s.sale_date) >= '2019-01-01' 
+    AND MAX(s.sale_date) <= '2019-03-31';
 
